@@ -150,9 +150,7 @@ Para acceder a esta pantalla, selecciona la opción **Estado de Denuncias** en e
 ### Pasos para Ver el Estado de las Denuncias
 1. **Revisa la Tabla**: La tabla muestra una lista de denuncias con su estado actual.
 2. **Navega a Opciones Adicionales**:
-    - **Denunc
-
-ias Favoritas**: Haz clic en el botón para ver tus denuncias favoritas.
+    - **Denuncias Favoritas**: Haz clic en el botón para ver tus denuncias favoritas.
     - **Denunciar Problema**: Haz clic en el botón para reportar un nuevo problema.
 
 ## Pantalla de Denuncias Favoritas
