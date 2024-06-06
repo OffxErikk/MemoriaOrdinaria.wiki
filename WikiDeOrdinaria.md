@@ -35,7 +35,7 @@ La pantalla de registro solicita la siguiente información:
 
 ### Pasos para Registrarse
 1. Completa todos los campos con la información solicitada.
-2. Acepta los términos y condiciones, verifica que eres mayor de 14 años y confirma que no eres un robot marcando las casillas correspondientes.
+2. Acepta los términos y condiciones, verifica que eres mayor de 16 años y confirma que no eres un robot marcando las casillas correspondientes.
 3. Haz clic en el botón **Enviar** para completar el registro.
 
 ### Validaciones
